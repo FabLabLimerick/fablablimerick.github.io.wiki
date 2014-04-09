@@ -2,7 +2,6 @@
 
 
 
-
 #Welcome To Fablab Limerick Wiki!
 The following wiki should be used as a source of information for all we have to offer at Fablab Limerick. Below we include info on the machines we have, how much it costs for you to use them and what they are capable of. 
 
@@ -10,7 +9,7 @@ If you have not used the equipment before we would invite you to attend an intro
 
 You can book any piece of equipment on (timetable coming soon).
 
-If you cannot find the info you are looking for, please send us an email fablab@saul.ie or drop into us at 7 Rutland street, Limerick City.
+If you cannot find the info you are looking for, please send us an email fablab@saul.ie or tweet us @fablabLimerick
 
 *Please note that Fablab Limerick is part of The School Of Architecture, University Of Limerick (SA UL). Therefore all SA UL students can avail of the space and equipment for free.*
 
@@ -36,7 +35,7 @@ Student              | €18
 Non Profit           | €24          
 Commercial           | €36       
 
-
+_Note: SA UL students do not have to pay for the use of the Lasersaur but we do require you to cut one layer of our Town Hall model as a practice run before you cut your own designs!_
 
 ### Technical Data 
 	Bed Size :      1220mm x 610mm
