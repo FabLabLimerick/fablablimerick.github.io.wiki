@@ -1,7 +1,6 @@
 
 
 
-
 #Welcome To Fablab Limerick Wiki!
 The following wiki should be used as a source of information for all we have to offer at Fablab Limerick. Below we include info on the machines we have, how much it costs for you to use them and what they are capable of. 
 
@@ -43,12 +42,30 @@ _Note: SA UL students do not have to pay for the use of the Lasersaur but we do 
 	Power:          100 Watt
 	
 	
-Material    | Thickness (mm)| Pattern     | Speed       | Power (%)
------------ | ------------  | ----------- | ----------- |  -------
-MDF         | 3.2mm         |     Cut     | 1500        | 100
-MDF         | 3.2mm         | Engrave     | ?           | ?
-Brown Card  | 0.5           |     Cut     |             |
-Brown Card  | 0.5           | Engrave     |             |
+Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)
+-----------          | ------------  | ----------- | ----------- |  -------
+MDF                  | 3.2           | Cut         | 1250        | 100
+MDF                  | 3.2           | Etch        | 2000        | 40
+Brown Card           | 0.5           | Cut         | 2000        | 30
+Brown Card           | 0.5           | Etch        | 2000        | 10
+Grey Card            | 1.0           | Cut         | 2000        | 45
+Grey Card            | 1.0           | Etch        | 2000        | 10
+Acrylic              | 3.0           | Cut         | 1300        | 100
+Acrylic              | 3.0           | Etch        | ?           | ?
+Glass                | 4.0           | Cut         | N/A         | N/A
+Glass                | 4.0           | Etch        | 1500        | 100
+Linen                | 0.5           | Cut         | 2000        | 25
+Linen                | 0.5           | Etch        | 2500        | 5
+Neoprene             | 1.0           | Cut         | 2200        | 30
+Neoprene             | 1.0           | Etch        | ?           | ?
+Tencel Coated        | 0.2           | Cut         | 2200        | 20
+Tencel Coated        | 0.2           | Etch        | ?           | ?
+Cotton Satin         | 0.2           | Cut         | 2400        | 20
+Cotton Satin         | 0.2           | Etch        | ?           | ?
+Polyester Stretch    | 0.2           | Cut         | 2400        | 20
+Polyester Stretch    | 0.2           | Etch        | ?           | ?
+Pre Felt Wool        | 0.019         | Cut         | 2400        | 20
+Pre Felt Wool        | 0.019         | Etch        | ?           | ?
 
 ### Preparing Drawings
 - Open any 2D drafting software like Autocad or Freecad (opensource). 
