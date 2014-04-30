@@ -1,6 +1,5 @@
 
 
-
 #Welcome To Fablab Limerick Wiki!
 The following wiki should be used as a source of information for all we have to offer at Fablab Limerick. Below we include info on the machines we have, how much it costs for you to use them and what they are capable of. 
 
@@ -20,7 +19,7 @@ If you cannot find the info you are looking for, please send us an email fablab@
 
 #Lasercutter (Lasersaur)
 ### Intro
-Staff and students @ Fab Lab Limerick have worked together to build their very own Laser Cutter. 'Lasersaur' is an open-source laser cutter with the ability to cut **paper, card, plastics, wood **and** textiles** at a high velocity and accuracy.
+Staff and students @ Fab Lab Limerick have worked together to build their very own Laser Cutter. 'Lasersaur' is an open-source laser cutter with the ability to cut **paper, card, plastics, wood** and **textiles** at a high velocity and accuracy.
 
 It has a bed size of 1220mm x 610mm with the power of a 100 Watt laser output that gives it the ability to cut and engrave large sheets of material.
 
