@@ -1,6 +1,6 @@
 
-
 #Welcome To Fablab Limerick Wiki!
+[Book Here] (http://fablablimerick.schedulista.com/)
 The following wiki should be used as a source of information for all we have to offer at Fablab Limerick. Below we include info on the machines we have, how much it costs for you to use them and what they are capable of. 
 
 If you have not used the equipment before we would invite you to attend an introductory workshop. Details of our workshops can be found by signing up to our [newsletter](http://fablab.saul.ie/) or following our [facebook](https://www.facebook.com/fablablimerick).
