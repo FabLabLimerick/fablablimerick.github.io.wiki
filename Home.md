@@ -64,6 +64,8 @@ Polyester Stretch    | 0.2           | Cut         | 2400        | 20
 Polyester Stretch    | 0.2           | Etch        | ?           | ?
 Pre Felt Wool        | 0.019         | Cut         | 2400        | 20
 Pre Felt Wool        | 0.019         | Etch        | ?           | ?
+Calico               | 0.2           | Cut         | 2400        | 20
+Calico               | 0.2           | Etch        | 2400        | 10
 
 ### Preparing Drawings
 - Open any 2D drafting software like Autocad or Freecad (opensource). 
