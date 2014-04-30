@@ -3,7 +3,7 @@ The following wiki should be used as a source of information for all we have to 
 
 If you have not used the equipment before we would invite you to attend an introductory workshop. Details of our workshops can be found by signing up to our [newsletter](http://fablab.saul.ie/) or following our [facebook](https://www.facebook.com/fablablimerick).
 
-You can book any piece of equipment on (timetable coming soon).
+You can book any piece of equipment on [Here] (http://fablablimerick.schedulista.com/).
 
 If you cannot find the info you are looking for, please send us an email fablab@saul.ie or tweet us @fablabLimerick
 
