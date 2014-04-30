@@ -87,7 +87,9 @@ files, eg. Adobe Illustrator or Inkscape (opensource).
 - Home Lasersaur and press play to cut.
 - **Do not** open Lasersaur without first stopping the cut process. 
 - When cutting is complete, remove your design and enjoy assembling it!
+
 [Book Here] (http://fablablimerick.schedulista.com/)
+
 ----
 
 
