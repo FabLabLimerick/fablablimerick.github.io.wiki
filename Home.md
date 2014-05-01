@@ -40,9 +40,9 @@ _Note: SA UL students do not have to pay for the use of the Lasersaur but we do 
 	Power:          100 Watt
 	
 	
-Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)
------------          | ------------  | ----------- | ----------- |  -------
-MDF                  | 3.2           | Cut         | 1250        | 100
+Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)  | Passes 
+-----------          | ------------  | ----------- | ----------- |  --------- |  -------
+MDF                  | 3.2           | Cut         | 1250        | 100        |    1
 MDF                  | 3.2           | Etch        | 2000        | 40
 Brown Card           | 0.5           | Cut         | 2000        | 30
 Brown Card           | 0.5           | Etch        | 2000        | 10
@@ -66,6 +66,9 @@ Pre Felt Wool        | 0.019         | Cut         | 2400        | 20
 Pre Felt Wool        | 0.019         | Etch        | ?           | ?
 Calico               | 0.2           | Cut         | 2400        | 20
 Calico               | 0.2           | Etch        | 2400        | 10
+Foamcore             | 5.0           | Cut         | 2000        | 70
+Foamcore             | 5.0           | Etch        | ?           | ?
+Birch Ply            | 4.0           | Cut         | 1100        | 100
 
 ### Preparing Drawings
 - Open any 2D drafting software like Autocad or Freecad (opensource). 
