@@ -158,9 +158,11 @@ To control the 3D printer you need to install a driver and two softwares on your
 * [Pronterface](http://www.reprappro.com/w/images/4/46/RepRapPro-Pronterface-Mac.zip)
 
 ######Using Slic3r
+Coming soon
 
 
 ######Using Pronterface
+Coming soon
 
 
 [Book Here](http://fablablimerick.schedulista.com/)
