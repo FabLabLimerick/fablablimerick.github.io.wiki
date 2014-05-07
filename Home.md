@@ -23,6 +23,14 @@ Staff and students @ Fab Lab Limerick have worked together to build their very o
 It has a bed size of 1220mm x 610mm with the power of a 100 Watt laser output that gives it the ability to cut and engrave large sheets of material.
 
 Lasercutting is the easiest form of digital fabrication we have to offer so it is a great machine to start off with.
+
+Useful Links for Lasercutting:
+[Thingiverse](http://www.thingiverse.com/), 
+[pinterest](http://www.pinterest.com/ponoko/laser-cut-design-gallery/),
+[make magazine](http://makezine.com/magazine/tutorial-laser-cutting-techniques-and-projects/)
+and [instructables](http://www.instructables.com/howto/lasercut/).
+
+
 ###Cost
 
 Individual           | Cost/hour 
@@ -39,6 +47,7 @@ _Note: SA UL students do not have to pay for the use of the Lasersaur but we do 
 
 	Power:          100 Watt
 	
+### Materials 	
 	
 Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)  | Passes 
 -----------          | ------------  | ----------- | ----------- |  --------- |  -------
@@ -70,6 +79,10 @@ Foamcore             | 5.0           | Cut         | 2000        | 70         | 
 Foamcore             | 5.0           | Etch        | ?           | ?          | ?
 Birch Ply            | 4.0           | Cut         | 1100        | 100        | 3
 Birch Ply            | 4.0           | Etch        | ?           | ?          | ?
+Felted Wool          | 3.0           | Cut         | 2000        | 40         | 1
+Felted Wool          | 3.0           | Etch        | 2000        | 10         | 1
+
+
 
 ### Preparing Drawings
 - Open any 2D drafting software like Autocad or Freecad (opensource). 
@@ -100,7 +113,57 @@ files, eg. Adobe Illustrator or Inkscape (opensource).
 
 
 #3D Printing (Reprap Mendel)
-Info coming soon.
+[Book Here](http://fablablimerick.schedulista.com/)
+###Intro
+3D printing is a form of additive manufacturing technology where a three dimensional object is created by laying down successive layers of material. The Reprap Mendel is an open-souce 3D printer that can print most of its own components. At Fab Lab Limerick we have two Reprap Mendel's built by staff and students working together. It can produce objects up to 210mm x 190mm x 140mm with layer accuracy of 0.3mm. It can print a large variety of plastics including PLA ABS and Nylon. More info about the Reprap Mendel is available [here](http://reprap.org/wiki/RepRapPro_Mendel) and [here](https://reprappro.com/shop/machine-kits/mendel-full-kit/).
+
+###Cost
+
+Individual           | Cost/hour 
+-----------          | ------------  
+SA UL Student         | €0         
+Student              | €4         
+Non Profit           | €7          
+Commercial           | €10  
+
+_Note: White PLA plastic is included in the hourly rate._
+
+
+### Technical Data 
+	Build Size :    
+    The printer can build objects up to 210mm x 190mm x140mm in size (lxbxh).
+    
+    
+### Materials
+ Fab Lab Limerick will keep a supply of white PLA plastic in stock. If you wish to print with other materials we would like you to source them yourself. [Plastic 2 Print](http://www.plastic2print.com/) has a good selection of good quality plastics to purchase.
+ 
+###Preparing Drawings
+######Download a 3D object
+[Thingiverse](http://www.thingiverse.com/) has many 3D files ready to download and print for free. The file type you need for printing is a .stl file. 
+######Draw a 3D Object
+
+If you would like to draw a 3D object, any 3D drawing software can be used including Sketchup, Rhino, Solidworks, Autocad 3D, etc. [Sketchup](http://www.sketchup.com/) can be downloaded for free and is a good software for a beginner to start with. Sketchup Tutorials are available [here](http://www.sketchup.com/learn/videos?playlist=58).The only requirement for a 3D software is that it can produce an .stl file type. If the base software cannot do this, install a plugin. The plugin for sketchup is available on the sketchup extensions warehouse [here](http://extensions.sketchup.com/en/content/sketchup-stl). Once you have your specific 3D object drawn export the .stl file.
+ 
+
+###3D Printing!
+To control the 3D printer you need to install a driver and two softwares on your personal laptop. The driver helps your computer connect to the printer. Slic3r is a software that takes your 3D model (.stl) slices it up and creates a file (gcode) that the printer can read. Pronterface is the software that is used to control the 3D printer. You can download and install the relevant files from here:
+
+######Windows
+* [Driver](http://www.ftdichip.com/Drivers/VCP.htm)
+* [Slic3r and Pronterface](http://www.reprappro.com/w/images/7/75/RepRapPro-Printrun-Slic3r.zip)
+
+######Mac
+* [Driver](http://www.ftdichip.com/Drivers/VCP.htm)
+* [Slic3r](http://slic3r.org/download)
+* [Pronterface](http://www.reprappro.com/w/images/4/46/RepRapPro-Pronterface-Mac.zip)
+
+######Using Slic3r
+
+
+######Using Pronterface
+
+
+[Book Here](http://fablablimerick.schedulista.com/)
 
 ---
 
@@ -110,5 +173,3 @@ Info coming soon.
 
 #CNC Router (Blackfoot)
 Info coming soon.
-
----
