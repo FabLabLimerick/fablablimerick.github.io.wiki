@@ -150,8 +150,8 @@ To control the 3D printer you need to install a driver and two softwares on your
 
 ######Windows
 * [Driver] (http://www.ftdichip.com/Drivers/CDM/CDM20824_Setup.exe)
-⋅⋅⋅You can have properly indented paragraphs within list items.
-⋅⋅⋅If that fails look [here](http://www.ftdichip.com/Drivers/VCP.htm)
+
+(Or if that fails look [here](http://www.ftdichip.com/Drivers/VCP.htm))
 * [Slic3r and Pronterface](http://www.reprappro.com/w/images/7/75/RepRapPro-Printrun-Slic3r.zip)
 
 ######Mac
