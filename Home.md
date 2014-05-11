@@ -149,8 +149,8 @@ If you would like to draw a 3D object, any 3D drawing software can be used inclu
 To control the 3D printer you need to install a driver and two softwares on your personal laptop. The driver helps your computer connect to the printer. Slic3r is a software that takes your 3D model (.stl) slices it up and creates a file (gcode) that the printer can read. Pronterface is the software that is used to control the 3D printer. You can download and install the relevant files from here:
 
 ######Windows
-*[Driver] (http://www.ftdichip.com/Drivers/CDM/CDM20824_Setup.exe)
-If that fails look [here](http://www.ftdichip.com/Drivers/VCP.htm)
+* [Driver] (http://www.ftdichip.com/Drivers/CDM/CDM20824_Setup.exe)
+⋅⋅⋅If that fails look [here](http://www.ftdichip.com/Drivers/VCP.htm)
 * [Slic3r and Pronterface](http://www.reprappro.com/w/images/7/75/RepRapPro-Printrun-Slic3r.zip)
 
 ######Mac
