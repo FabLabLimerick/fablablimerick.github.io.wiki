@@ -53,14 +53,18 @@ Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)  | 
 -----------          | ------------  | ----------- | ----------- |  --------- |  -------
 MDF                  | 3.2           | Cut         | 1250        | 100        | 1
 MDF                  | 3.2           | Etch        | 2000        | 40         | 1
+MDF                  | 2.0           | Cut         | 2000        | 100        | 1
+MDF                  | 2.0           | Etch        | 2000        | 40         | 1
 Brown Card           | 0.5           | Cut         | 2000        | 30         | 1
 Brown Card           | 0.5           | Etch        | 2000        | 10         | 1
+Brown Card           | 1.5           | Cut         | 2000        | 75         | 1
+Brown Card           | 1.5           | Etch        | 2000        | 10         | 1
 Grey Card            | 1.0           | Cut         | 2000        | 45         | 1
 Grey Card            | 1.0           | Etch        | 2000        | 10         | 1
-Acrylic              | 3.0           | Cut         | 1300        | 100        | 1
-Acrylic              | 3.0           | Etch        | ?           | ?          | ?
+Acrylic              | 3.0           | Cut         | 950         | 100        | 1
+Acrylic              | 3.0           | Etch        | 2000        | 20         | ?
 Glass                | 4.0           | Cut         | N/A         |            | N/A  
-Glass                | 4.0           | Etch        | 1500        | 100        | 1
+Glass                | 4.0           | Etch        | 2000        | 60         | 1
 Linen                | 0.5           | Cut         | 2000        | 25         | 1
 Linen                | 0.5           | Etch        | 2500        | 5          | 1
 Neoprene             | 1.0           | Cut         | 2200        | 30         | 1
@@ -81,6 +85,9 @@ Birch Ply            | 4.0           | Cut         | 1100        | 100        | 
 Birch Ply            | 4.0           | Etch        | ?           | ?          | ?
 Felted Wool          | 3.0           | Cut         | 2000        | 40         | 1
 Felted Wool          | 3.0           | Etch        | 2000        | 10         | 1
+Corriboard           | 4.0           | Cut         | 1600        | 100        | 1
+Corriboard           | 4.0           | Etch        | ?           | ?          | ?
+
 
 
 
