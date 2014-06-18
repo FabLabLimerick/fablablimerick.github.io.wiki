@@ -49,44 +49,44 @@ _Note: SA UL students do not have to pay for the use of the Lasersaur but we do 
 	
 ### Materials 	
 	
-Material             | Thickness (mm)| Pattern     | Speed  (F)  | Power (%)  | Passes 
------------          | ------------  | ----------- | ----------- |  --------- |  -------
-MDF                  | 3.2           | Cut         | 1250        | 100        | 1
-MDF                  | 3.2           | Etch        | 2000        | 40         | 1
-MDF                  | 2.0           | Cut         | 2000        | 100        | 1
-MDF                  | 2.0           | Etch        | 2000        | 40         | 1
-Brown Card           | 0.5           | Cut         | 2000        | 30         | 1
-Brown Card           | 0.5           | Etch        | 2000        | 10         | 1
-Brown Card           | 1.5           | Cut         | 2000        | 75         | 1
-Brown Card           | 1.5           | Etch        | 2000        | 10         | 1
-Grey Card            | 1.0           | Cut         | 2000        | 45         | 1
-Grey Card            | 1.0           | Etch        | 2000        | 10         | 1
-Acrylic              | 3.0           | Cut         | 950         | 100        | 1
-Acrylic              | 3.0           | Etch        | 2000        | 20         | ?
-Glass                | 4.0           | Cut         | N/A         |            | N/A  
-Glass                | 4.0           | Etch        | 2000        | 60         | 1
-Linen                | 0.5           | Cut         | 2000        | 25         | 1
-Linen                | 0.5           | Etch        | 2500        | 5          | 1
-Neoprene             | 1.0           | Cut         | 2200        | 30         | 1
-Neoprene             | 1.0           | Etch        | ?           | ?          | ?
-Tencel Coated        | 0.2           | Cut         | 2200        | 20         | 1
-Tencel Coated        | 0.2           | Etch        | ?           | ?          | ?
-Cotton Satin         | 0.2           | Cut         | 2400        | 20         | 1
-Cotton Satin         | 0.2           | Etch        | ?           | ?          | ?
-Polyester Stretch    | 0.2           | Cut         | 2400        | 20         | 1
-Polyester Stretch    | 0.2           | Etch        | ?           | ?          | ?
-Pre Felt Wool        | 0.019         | Cut         | 2400        | 20         | 1
-Pre Felt Wool        | 0.019         | Etch        | ?           | ?          | ?
-Calico               | 0.2           | Cut         | 2400        | 20         | 1
-Calico               | 0.2           | Etch        | 2400        | 10         | 1
-Foamcore             | 5.0           | Cut         | 2000        | 70         | 1
-Foamcore             | 5.0           | Etch        | ?           | ?          | ?
-Birch Ply            | 4.0           | Cut         | 1100        | 100        | 3
-Birch Ply            | 4.0           | Etch        | ?           | ?          | ?
-Felted Wool          | 3.0           | Cut         | 2000        | 40         | 1
-Felted Wool          | 3.0           | Etch        | 2000        | 10         | 1
-Corriboard           | 4.0           | Cut         | 1600        | 100        | 1
-Corriboard           | 4.0           | Etch        | ?           | ?          | ?
+Material             | Thickness (mm)| Pattern     | Feedrate (mm/min)  | Power (%)  | Passes 
+-----------          | ------------  | ----------- | ------------------ |  --------- |  -------
+MDF                  | 3.2           | Cut         | 1250               | 100        | 1
+MDF                  | 3.2           | Etch        | 2000               | 40         | 1
+MDF                  | 2.0           | Cut         | 2000               | 100        | 1
+MDF                  | 2.0           | Etch        | 2000               | 40         | 1
+Brown Card           | 0.5           | Cut         | 2000               | 30         | 1
+Brown Card           | 0.5           | Etch        | 2000               | 10         | 1
+Brown Card           | 1.5           | Cut         | 2000               | 75         | 1
+Brown Card           | 1.5           | Etch        | 2000               | 10         | 1
+Grey Card            | 1.0           | Cut         | 2000               | 45         | 1
+Grey Card            | 1.0           | Etch        | 2000               | 10         | 1
+Acrylic              | 3.0           | Cut         | 950                | 100        | 1
+Acrylic              | 3.0           | Etch        | 2000               | 20         | ?
+Glass                | 4.0           | Cut         | N/A                |            | N/A  
+Glass                | 4.0           | Etch        | 2000               | 60         | 1
+Linen                | 0.5           | Cut         | 2000               | 25         | 1
+Linen                | 0.5           | Etch        | 2500               | 5          | 1
+Neoprene             | 1.0           | Cut         | 2200               | 30         | 1
+Neoprene             | 1.0           | Etch        | ?                  | ?          | ?
+Tencel Coated        | 0.2           | Cut         | 2200               | 20         | 1
+Tencel Coated        | 0.2           | Etch        | ?                  | ?          | ?
+Cotton Satin         | 0.2           | Cut         | 2400               | 20         | 1
+Cotton Satin         | 0.2           | Etch        | ?                  | ?          | ?
+Polyester Stretch    | 0.2           | Cut         | 2400               | 20         | 1
+Polyester Stretch    | 0.2           | Etch        | ?                  | ?          | ?
+Pre Felt Wool        | 0.019         | Cut         | 2400               | 20         | 1
+Pre Felt Wool        | 0.019         | Etch        | ?                  | ?          | ?
+Calico               | 0.2           | Cut         | 2400               | 20         | 1
+Calico               | 0.2           | Etch        | 2400               | 10         | 1
+Foamcore             | 5.0           | Cut         | 2000               | 70         | 1
+Foamcore             | 5.0           | Etch        | ?                  | ?          | ?
+Birch Ply            | 4.0           | Cut         | 1100               | 100        | 3
+Birch Ply            | 4.0           | Etch        | ?                  | ?          | ?
+Felted Wool          | 3.0           | Cut         | 2000               | 40         | 1
+Felted Wool          | 3.0           | Etch        | 2000               | 10         | 1
+Corriboard           | 4.0           | Cut         | 1600               | 100        | 1
+Corriboard           | 4.0           | Etch        | ?                  | ?          | ?
 
 
 
