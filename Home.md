@@ -63,6 +63,8 @@ Grey Card            | 1.0           | Cut         | 2000               | 45    
 Grey Card            | 1.0           | Etch        | 2000               | 10         | 1
 Acrylic              | 3.0           | Cut         | 950                | 100        | 1
 Acrylic              | 3.0           | Etch        | 2000               | 20         | ?
+Arcylic              | 5.0           | Cut         | 750                | 100        | 2
+Acrylic              | 5.0           | Etch        | 2000               | 20         | 1
 Glass                | 4.0           | Cut         | N/A                |            | N/A  
 Glass                | 4.0           | Etch        | 2000               | 60         | 1
 Linen                | 0.5           | Cut         | 2000               | 25         | 1
@@ -87,6 +89,8 @@ Felted Wool          | 3.0           | Cut         | 2000               | 40    
 Felted Wool          | 3.0           | Etch        | 2000               | 10         | 1
 Corriboard           | 4.0           | Cut         | 1600               | 100        | 1
 Corriboard           | 4.0           | Etch        | ?                  | ?          | ?
+Lino                 | 4.0           | Cut         | 1500               | 100        | 1
+Lino                 | 4.0           | Etch        | 2400               | 30         | 1
 
 
 
