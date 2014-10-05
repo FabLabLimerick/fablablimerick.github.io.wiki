@@ -133,8 +133,8 @@ files, eg. Adobe Illustrator or Inkscape (opensource).
 Individual           | Cost/hour 
 -----------          | ------------  
 SA UL Student         | €0         
-Student              | €4         
-Non Profit           | €7          
+Student              | €5         
+Non Profit           | €7.50          
 Commercial           | €10  
 
 _Note: White PLA plastic is included in the hourly rate._
