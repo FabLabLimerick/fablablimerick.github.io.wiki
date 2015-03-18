@@ -51,7 +51,6 @@ _Note: SA UL students do not have to pay for the use of the Lasersaur but we do 
 	
 Material             | Thickness (mm)| Pattern     | Feedrate (mm/min)  | Power (%)  | Passes 
 -----------          | ------------  | ----------- | ------------------ |  --------- |  -------
-WOOD
 MDF                  | 3.2           | Cut         | 1250               | 100        | 1
 MDF                  | 3.2           | Etch        | 2000               | 40         | 1
 MDF                  | 2.0           | Cut         | 2000               | 100        | 1
