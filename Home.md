@@ -58,7 +58,6 @@ MDF                  | 2.0           | Cut         | 2000               | 100   
 MDF                  | 2.0           | Etch        | 2000               | 40         | 1
 Birch Ply            | 4.0           | Cut         | 1100               | 100        | 3
 Birch Ply            | 4.0           | Etch        | ?                  | ?          | ?
-CARD
 Brown Card           | 0.5           | Cut         | 2000               | 30         | 1
 Brown Card           | 0.5           | Etch        | 2000               | 10         | 1
 Brown Card           | 1.5           | Cut         | 2000               | 75         | 1
@@ -67,7 +66,6 @@ Grey Card            | 1.0           | Cut         | 2000               | 45    
 Grey Card            | 1.0           | Etch        | 2000               | 10         | 1
 Kraftliner           | 2.5           | Cut         | 1500               | 80         | 1
 Kraftliner           | 2.5           | Etch        | 1500               | 25         | 1
-PLASTICS
 Acrylic              | 3.0           | Cut         | 950                | 100        | 1
 Acrylic              | 3.0           | Etch        | 2000               | 20         | ?
 Arcylic              | 5.0           | Cut         | 750                | 100        | 2
@@ -78,12 +76,9 @@ Corriboard           | 4.0           | Cut         | 1600               | 100   
 Corriboard           | 4.0           | Etch        | ?                  | ?          | ?
 Lino                 | 4.0           | Cut         | 1500               | 100        | 1
 Lino                 | 4.0           | Etch        | 2400               | 30         | 1
-GLASS
 Glass                | 4.0           | Cut         | ?                  |            | ? 
 Glass                | 4.0           | Etch        | 2000               | 60         | 1
-Float Glass          | 2.0           | Cut       
-
-FABRICS
+Float Glass          | 2.0           | Cut         |                    |            |
 Linen                | 0.5           | Cut         | 2000               | 25         | 1
 Linen                | 0.5           | Etch        | 2500               | 5          | 1
 Neoprene             | 1.0           | Cut         | 2200               | 30         | 1
