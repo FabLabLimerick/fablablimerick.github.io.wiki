@@ -266,7 +266,7 @@ It is very important to use tabs in your work. Tabs are small bridges of materia
 ### CNC Cutting
 
 ######Safety
-The Shopbot CNC Router is an **extremely** dangerous piece of equipment if misused. Please keep a safe distance back from machine at all times when it is in operation. Take note of all emergency stops before turning the machine on. If you are not completely sure the machine is cutting correctly, pause it before inspecting. Shopbot can be pauses by pressing spacebar on Keyboard.
+The Shopbot CNC Router is an **extremely** dangerous piece of equipment if misused. Please keep a safe distance back from machine at all times when it is in operation. Please use eye and ear protection when using the Shopbot. Do not wear loose clothing or jewellery. Tie back long hair. Take note of all emergency stops before turning the machine on. If you are not completely sure the machine is cutting correctly, pause the Shopbot and the extraction before inspecting. Shopbot can be paused by pressing spacebar on Keyboard.
 
 ######Control Software
 Shopbot 3 is the proprietry software available for our Shopbot CNC. It is used to send manual commands and g-code to the CNC Router. It is installed on our computer and directly connected to the CNC. When the 'Yellow Box' is open you can use the keyboard to manually move the machine. The 'Yellow Box' must be closed to send any other commands to the machine.
