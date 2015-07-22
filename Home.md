@@ -147,7 +147,67 @@ files, eg. Adobe Illustrator or [Inkscape](https://inkscape.org/en/) (opensource
 
 
 
+----
+#Lasercutter (Trotec)
+[Book Here](http://fablablimerick.schedulista.com/)
+### Intro
+Our Trotec Speedy 400 is a large, fast laser cutter that has the ability to do incredible detail. It will accept both vector and raster graphices. A range of materials can be cut or engraved including **paper, card, plastics, wood, rubber, glass** and **textiles**. The Trotec cannot cut Metals, PVC or Polycarbonate.
 
+The Trotec is a commercial grade laser cutter with a bed size of 1000mm x 610mm. It has the power of an 80 Watt laser that gives it the ability to cut and engrave large sheets of material.
+
+
+
+
+###Cost
+
+Individual           | Cost/hour 
+-----------          | ------------  
+SAUL Student         | €0         
+Student              | €25         
+Non Profit           | €37          
+Commercial           | €50       
+
+
+
+### Technical Data 
+	Bed Size :      1000mm x 610mm
+
+	Power:          80 Watt
+
+### Preparing Drawings
+
+Files are sent to the priter as if it was a printer and therefore files can be sent from a number of softwares. We have a computer set up in the Fab Lab permanently connected to the Trotec with the following softwares installed on it:
+
+Adobe Illustarator
+To use adobe illustrator to prepare the lasercutting drawings please abide the following criteria:
+
+- Artboard size: 			1000 x 610mm
+- Document colour mode: 	RGB
+- Line weight:				0.001pt
+- Raster Engrave:			Fill, RGB Black
+- Vector Engrave			Stroke, RGB Red
+- Vector Cut				Stroke, RGB Magenta
+
+
+### Lasercutting
+
+- Take note of Lasersaur safety, Emergency stop button, where Fire extinguisher is placed and where nearest exit is.
+- Switch Trotec on with the key. Switch computer on. 
+- Transfer your file onto the computer using a memory stick.
+- Open the file in one of the available softwares: Adobe Illustrator,
+- To send drawing to lasercutter click 'File', then 'Print'. This will open up a printing dialogue box. Pick 'setup' and then 'preferences'. You will be confronted by a few options. 
+- Minimize to jobsize: Ticked: only the drawing will be sent to the laser. Unticked:the entire page with be sent to laser.
+- Pick your required material.
+- Process mode:
+- Resolution:
+- Cut line:
+- Halftone:
+- To send, click JC, then print, then print again. 
+- The JC (job control software) will flash. Click on it to open it.
+
+Job Control
+
+[Book Here](http://fablablimerick.schedulista.com/)
 ----
 #3D Printing
 [Book Here](http://fablablimerick.schedulista.com/)
