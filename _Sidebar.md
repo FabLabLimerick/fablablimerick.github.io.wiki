@@ -5,3 +5,5 @@
 [Lasersaur](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-lasersaur)
 
 [Trotec](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-trotec)
+
+[3D-Printing](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#3d-printing)
