@@ -6,4 +6,7 @@ For Laser Cutting with Inkscape, to avoid any inherent scaling issues, you shoul
 
 * For Mac/Linux: Copy the above template to `~/.config/inkscape/templates`. `~/.config` is a hidden folder, so you may need to change your Finder view setting to see it on Mac. However if you click `Go > Go To Folder` you can type the above location to be taken to that location.
 
-If you rename this as `default.svg` (with no capital letters) and replace the existing file of the same name this becomes the file that opens when you launch Inkscape.
+If you rename this as `default.svg` (with no capital letters) and replace the existing file of the same name this becomes the file that opens when you launch Inkscape, with the correct dimensions and scaling.
+
+### File Types
+Inkscape works natively with .SVG files, which can be used for laser cutting.
