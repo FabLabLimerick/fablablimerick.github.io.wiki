@@ -13,5 +13,7 @@ Inkscape works natively with .SVG files, which can be used for laser cutting. Re
 
 ## Setting up Inkscape for use with the Trotec
 As described above, you can use a template for drawings -
-[template](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
-[t2](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
+[](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
+* [template](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
+* [Inkscape Swatch](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.gpl)
+* [Illustrator Swatch](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.ase)
