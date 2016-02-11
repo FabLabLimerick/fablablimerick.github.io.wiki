@@ -3,6 +3,7 @@
 [Materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#materials)
 
 [Lasersaur](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-lasersaur)
+* [(using Inkscape)](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
 
 [Trotec](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-trotec)
 
