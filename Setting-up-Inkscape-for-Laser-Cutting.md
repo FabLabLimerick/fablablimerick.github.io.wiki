@@ -9,4 +9,4 @@ For Laser Cutting with Inkscape, to avoid any inherent scaling issues, you shoul
 If you rename this as `default.svg` (with no capital letters) and replace the existing file of the same name this becomes the file that opens when you launch Inkscape, with the correct dimensions and scaling.
 
 ### File Types
-Inkscape works natively with .SVG files, which can be used for laser cutting.
+Inkscape works natively with .SVG files, which can be used for laser cutting. Remember to outline any text elements and to assign distinct colours to each type of cut or engrave - these can be any colour, just as long as they are different, that is how the LasersaurApp will differentiate between the different settings needed for your job.
