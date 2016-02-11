@@ -1,6 +1,6 @@
 ## Setting up Inkscape for use with the Lasersaur Laser Cutter
 
-For Laser Cutting with Inkscape, to avoid any inherent scaling issues, you should download this [Lasersaur Template (uploaded by Stefanix)](https://groups.google.com/group/lasersaur/attach/7b0c933b5665b43d/Lasersaur.svg?part=0.1&authuser=0). Laser cutting is only possible with versions 0.9.1 or later, which you can download from [inkscape.org](inkscape.org).
+For Laser Cutting with Inkscape, to avoid any inherent scaling issues, you should download this [Lasersaur Template (uploaded by Stefanix)](https://groups.google.com/group/lasersaur/attach/7b0c933b5665b43d/Lasersaur.svg?part=0.1&authuser=0). Laser cutting is only possible with versions 0.9.1 or later, which you can download from [inkscape.org](https://inkscape.org/download/).
 
 * For Windows: Open `Program Files > Inkscape > share > templates` Copy the template file that you have just downloaded into this folder. 
 
