@@ -10,3 +10,7 @@ If you rename this as `default.svg` (with no capital letters) and replace the ex
 
 ### File Types
 Inkscape works natively with .SVG files, which can be used for laser cutting. Remember to outline any text elements and to assign distinct colours to each type of cut or engrave - these can be any colour, just as long as they are different, that is how the LasersaurApp will differentiate between the different settings needed for your job.
+
+## Setting up Inkscape for use with the Trotec
+As described above, you can use a template for drawings -
+[template](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
