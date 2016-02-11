@@ -1,0 +1,9 @@
+## Setting up Inkscape for use with the Lasersaur Laser Cutter
+
+For Laser Cutting with Inkscape, to avoid any inherent scaling issues, you should download this [Lasersaur Template (uploaded by Stefanix)](https://groups.google.com/group/lasersaur/attach/7b0c933b5665b43d/Lasersaur.svg?part=0.1&authuser=0). Laser cutting is only possible with versions 0.9.1 or later, which you can download from [inkscape.org](inkscape.org).
+
+* For Windows: Open `Program Files > Inkscape > share > templates` Copy the template file that you have just downloaded into this folder. 
+
+* For Mac/Linux: Copy the above template to `~/.config/inkscape/templates`. `~/.config` is a hidden folder, so you may need to change your Finder view setting to see it on Mac. However if you click `Go > Go To Folder` you can type the above location to be taken to that location.
+
+If you rename this as `default.svg` (with no capital letters) and replace the existing file of the same name this becomes the file that opens when you launch Inkscape.
