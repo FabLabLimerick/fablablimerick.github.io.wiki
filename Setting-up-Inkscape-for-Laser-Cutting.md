@@ -13,8 +13,7 @@ Inkscape works natively with .SVG files, which can be used for laser cutting. Re
 
 ## Setting up Inkscape for use with the Trotec
 As described above, you can use a template for drawings -
-* [Inkscape template - direct](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.svg)
-* [Volunteer PDF](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/VolunteerDoc.pdf)
-* [Inkscape template](https://github.com/FabLabLimerick/fablablimerick.github.io/blob/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg)
-* [Inkscape Swatch](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.gpl)
-* [Illustrator Swatch](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.ase)
+
+* [Trotec template (Inkscape)](https://github.com/FabLabLimerick/fablablimerick.github.io/blob/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg)
+* [Trotec Swatch (Inkscape)](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.gpl)
+* [Trotec Swatch (Illustrator)](https://raw.githubusercontent.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.ase)
