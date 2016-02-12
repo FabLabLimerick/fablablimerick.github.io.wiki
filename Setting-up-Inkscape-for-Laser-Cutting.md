@@ -16,7 +16,6 @@ As described above, you can use a template for drawings -
 
 * <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg" download>Trotec template (Inkscape)</a>
 
-* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.gpl" download>Trotec Swatch (Inkscape)</a>
+* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/blob/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.gpl" download>Trotec Swatch (Inkscape)</a>
 
-* [Trotec Swatch (Inkscape)](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.gpl?raw=true)
-* [Trotec Swatch (Illustrator)](https://github.com/FabLabLimerick/fablablimerick.github.io/tree/developer/app/assets/Trotec.ase)
+* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.ase" download>Trotec Swatch (Illustrator)</a>
