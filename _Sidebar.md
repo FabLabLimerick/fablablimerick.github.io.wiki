@@ -1,6 +1,7 @@
 [Welcome to Fab Lab Wiki](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#welcome-to-fablab-limerick-wiki)
 
 [Materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#materials)
+* [Prices](https://docs.google.com/spreadsheets/d/1oCoTpDDgATgerDP9VOujSDMucu1Xckp-uA16bmHDWZo/pubhtml)
 
 [Lasersaur](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-lasersaur)
 * [(using Inkscape)](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
