@@ -11,11 +11,11 @@ If you rename this as `default.svg` (with no capital letters) and replace the ex
 ### File Types
 Inkscape works natively with .SVG files, which can be used for laser cutting. Remember to outline any text elements and to assign distinct colours to each type of cut or engrave - these can be any colour, just as long as they are different, that is how the LasersaurApp will differentiate between the different settings needed for your job.
 
-## Setting up Inkscape for use with the Trotec
-As described above, you can use a template for drawings -
+## Other links:
+As described above, you can also use the templates below to help in preparing files for the Trotec. Inkscape files need to be installed in their respective folder inside `C:\Program Files\Inkscape\share\templates` or `~/.config/inkscape/templates`
 
 * <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg" download>Trotec template (Inkscape)</a>
 
 * <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.gpl" download>Trotec Swatch (Inkscape)</a>
 
-* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.ase" download>Trotec Swatch (Illustrator)</a>
+* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.ase" download>Trotec Swatch (Illustrator)</a> This swatch can be loaded by going to `Window > Swatch Libraries > Other Libraries... `. Or it can be added to your default swatch list by copying this file to `C` (on PC) or `/Applications/(Your version of Adobe Illustrator)/Presets.localized/en_GB` (on Mac).
