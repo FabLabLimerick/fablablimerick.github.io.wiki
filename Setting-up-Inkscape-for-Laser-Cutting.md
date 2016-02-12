@@ -14,7 +14,7 @@ Inkscape works natively with .SVG files, which can be used for laser cutting. Re
 ## Other links:
 As described above, you can also use the templates below to help in preparing files for the Trotec. Inkscape files need to be installed in their respective folder inside `C:\Program Files\Inkscape\share\templates` or `~/.config/inkscape/templates`
 
-* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg" download>Trotec template (Inkscape)</a>
+* <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.svg" download>Trotec template (Inkscape)</a> (Right click and "Save Link As" to download)
 
 * <a href="https://cdn.rawgit.com/FabLabLimerick/fablablimerick.github.io/a25482298b580ffb31d461b0ef1f9e51a14b46b6/app/assets/Trotec.gpl" download>Trotec Swatch (Inkscape)</a>
 
