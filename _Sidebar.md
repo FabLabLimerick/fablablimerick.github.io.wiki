@@ -4,7 +4,8 @@
 * [Prices](https://docs.google.com/spreadsheets/d/1oCoTpDDgATgerDP9VOujSDMucu1Xckp-uA16bmHDWZo/pubhtml)
 
 [Lasersaur](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-lasersaur)
-* [(using Inkscape)](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
+* [using Inkscape](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
+* [Material Library](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library)
 
 [Trotec](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-trotec)
 
