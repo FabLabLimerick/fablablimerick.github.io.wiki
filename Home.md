@@ -60,7 +60,7 @@ Commercial           | €36
 	
 ### Materials
 
-The lasersaur is capable of cutting many materials. Our [library of materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library) contains a list of cutting settings for materials we have cut. We are happy to test cutting new materials as long as they are safe to cut! The Lasersaur _cannot_ cut Metals, PVC or Polycarbonate. 	
+The lasersaur is capable of cutting many materials. Our [library of materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library) contains a list of cutting settings for materials we have cut. We are happy to test cutting new materials as long as they are safe to cut! The Lasersaur **cannot** cut Metals, PVC or Polycarbonate. 	
 
 ### Preparing Drawings
 - Open any 2D drafting software like Autocad or [Draftsight](http://www.3ds.com/products-services/draftsight-cad-software/free-download/) (freeware). 
