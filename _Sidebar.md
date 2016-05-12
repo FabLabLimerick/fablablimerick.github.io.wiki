@@ -1,6 +1,6 @@
 [**Welcome to Fab Lab Wiki**](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#welcome-to-fablab-limerick-wiki)
 
-[Materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#materials)
+* [Materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#materials)
 * [Material Price List](https://docs.google.com/spreadsheets/d/1oCoTpDDgATgerDP9VOujSDMucu1Xckp-uA16bmHDWZo/pubhtml)
 
 **Setting Up Drawings & Files**
