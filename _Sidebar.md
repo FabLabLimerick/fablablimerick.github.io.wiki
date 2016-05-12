@@ -3,7 +3,7 @@
 [Materials](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#materials)
 * [Material Price List](https://docs.google.com/spreadsheets/d/1oCoTpDDgATgerDP9VOujSDMucu1Xckp-uA16bmHDWZo/pubhtml)
 
-Setting Up Drawings & Files
+**Setting Up Drawings & Files**
 * [using Inkscape](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
 * [Lasersaur Library](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library)
 
