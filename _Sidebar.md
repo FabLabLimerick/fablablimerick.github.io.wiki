@@ -13,5 +13,5 @@
 * [3D-Printing](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#3d-printing)
 * [CNC Router](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#cnc-router-shopbot)
 
-
+** **
 * [FAQ](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#faq)
