@@ -14,4 +14,4 @@
 * [CNC Router](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#cnc-router-shopbot)
 
 ** **
-* [FAQ](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#faq)
+* [FAQ](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/faq)
