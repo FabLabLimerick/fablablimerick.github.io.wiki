@@ -4,7 +4,7 @@ There are a huge number of materials that can be cut by laser. The Trotec and th
 
 Our laser cutters cannot cut ferrous metals (shiny), mirrored surfaces, PVC, carbon fiber. Glass can be engraved with some success, but cutting is not possible. Stone? Engraving is ok; Cutting not possible.
 
-A great reference if you are unsure is the [Trotec Website](Trotec.com). If you are unsure, perhaps you can find a reference online, if you are at still unable to determine a material's suitability please drop us a query at [mailto:fablab@saul.ie](fablab@saul.ie)
+A great reference if you are unsure is the [Trotec Website](Trotec.com). If you are unsure, perhaps you can find a reference online, if you are at still unable to determine a material's suitability please drop us a query at [fablab@saul.ie](mailto:fablab@saul.ie)
 ___
 
 ###I have a project to do. How do I work out how much it will cost?
