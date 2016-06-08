@@ -6,3 +6,10 @@ Our laser cutters cannot cut ferrous metals (shiny), mirrored surfaces, PVC, car
 
 A great reference if you are unsure is the [Trotec Website](Trotec.com). If you are unsure, perhaps you can find a reference online, if you are at still unable to determine a material's suitability please drop us a query at [mailto:fablab@saul.ie](fablab@saul.ie)
 ___
+
+###I have a project to do. How do I work out how much it will cost?
+
+Generally, we calculate each job's cost from the machine time required, and the material costs. The cost for machine use is determined based on the intended use for the project(ie. Commercial etc.), and can be seen in the relevant machine sections on this wiki.
+Extras that may apply include Design, or Technical Assistance, Special Material Expenses (for instance 3D printing in a more expensive material). There is a fee of €20 per hour for Technical Assistance, which needs to be arranged in advance by email. Technical Assistance does not include Design.
+
+___
