@@ -1,4 +1,4 @@
-#Welcome To Fablab Limerick Wiki!
+#Welcome To Fab Lab Limerick Wiki!
 The following wiki should be used as a source of information for all we have to offer at Fablab Limerick. Below we include info on the machines available, costs to use them and what they are capable of. 
 
 If you have not used the equipment before we would invite you to attend an introductory workshop. Details of our monthly 101 introductory workshops can be found on our [website](http://fablab.saul.ie/events/).
