@@ -7,7 +7,7 @@
 **Drawings & Files**
 * [using Inkscape](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Setting-up-Inkscape-for-Laser-Cutting)
 * [Lasersaur Library](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/Lasersaur-Material-Library)
-* [3D Printing Files](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/)
+* [3D Printing Files](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki/3D-Printing-Files)
 
 **Machines**
 * [Lasersaur](https://github.com/FabLabLimerick/fablablimerick.github.io/wiki#lasercutter-lasersaur)
